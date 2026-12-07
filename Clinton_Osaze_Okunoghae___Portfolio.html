@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinton Osaze Okunoghae | Executive Operations & Financial Strategy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070D19',
+              900: '#0B1324',
+              800: '#111D35',
+              700: '#192948',
+            },
+            emeraldAccent: {
+              500: '#10B981',
+              600: '#059669',
+            },
+            goldAccent: {
+              400: '#FBBF24',
+              500: '#F59E0B',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-navy-950 dark:text-slate-100 antialiased selection:bg-emerald-500 selection:text-white transition-colors duration-300">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-navy-900 dark:bg-slate-800 text-white px-5 py-3.5 rounded-xl shadow-2xl border border-slate-700/80 flex items-center gap-3 text-sm font-medium">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-white/85 dark:bg-navy-950/85 border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-navy-900 dark:bg-emerald-500/15 border border-slate-800 dark:border-emerald-500/40 flex items-center justify-center text-white dark:text-emerald-400 font-display font-extrabold text-sm tracking-tight group-hover:scale-105 transition-transform">
+          CO
+        </div>
+        <div class="hidden sm:block">
+          <span class="font-display font-bold text-slate-900 dark:text-white text-sm tracking-tight">Clinton Okunoghae</span>
+          <span class="block text-[11px] text-slate-500 dark:text-slate-400 leading-none mt-0.5">Executive Ops &amp; Strategy</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#impact" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Impact</a>
+        <a href="#competencies" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Value Proposition</a>
+        <a href="#case-studies" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Proof Points</a>
+        <a href="#experience" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Experience</a>
+        <a href="#credentials" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Education</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="theme-toggle" aria-label="Toggle dark mode" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-navy-900 text-slate-700 dark:text-slate-300 hover:border-emerald-500/50 transition-colors">
+          <!-- Sun icon (shown in dark mode) -->
+          <svg id="icon-sun" class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72 1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg id="icon-moon" class="w-4 h-4 block dark:hidden text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button onclick="openSummaryModal()" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-navy-900 hover:bg-slate-100 dark:hover:bg-navy-800 text-slate-800 dark:text-slate-200 transition-colors">
+          <svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z"></path>
+          </svg>
+          Executive Brief
+        </button>
+
+        <a href="#contact" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-navy-900 dark:bg-emerald-600 hover:bg-navy-800 dark:hover:bg-emerald-500 text-white shadow-sm transition-colors">
+          Connect
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-14 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-200/70 dark:border-slate-800/70">
+      <!-- Subtle ambient glow -->
+      <div class="absolute inset-0 pointer-events-none overflow-hidden">
+        <div class="absolute -top-24 right-1/4 w-96 h-96 bg-emerald-500/10 dark:bg-emerald-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute top-32 -left-24 w-80 h-80 bg-amber-500/10 dark:bg-amber-500/5 rounded-full blur-3xl"></div>
+      </div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 dark:bg-emerald-500/15 border border-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-xs font-semibold">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Open to Executive Operations, Chief of Staff / EA to CEO &amp; Strategy Roles
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
+              Clinton Osaze <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500 dark:from-emerald-400 dark:to-amber-300">Okunoghae</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl font-semibold text-slate-700 dark:text-slate-200 leading-snug max-w-3xl">
+              High-Ownership Executive Operations, Stakeholder Coordination &amp; Financial Strategy Professional
+            </p>
+
+            <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl">
+              5+ years turning high-stakes priorities into disciplined execution across Tier-1 banking and field operations. Experienced stewarding <strong class="text-slate-900 dark:text-slate-200 font-semibold">₦2B+ portfolios</strong>, mobilizing <strong class="text-slate-900 dark:text-slate-200 font-semibold">₦2.4B+ in deposits</strong>, catching compliance and process bottlenecks before they escalate, and aligning stakeholders with speed, discretion, and numerical rigor.
+            </p>
+
+            <!-- Location & Quick Info Pills -->
+            <div class="flex flex-wrap items-center gap-y-2 gap-x-5 text-sm text-slate-600 dark:text-slate-400 pt-1">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Benin City, Edo State, Nigeria (Flexible / Travel-Ready)
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                MBA Candidate (Wellspring University)
+              </span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#case-studies" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-navy-900 dark:bg-emerald-600 hover:bg-navy-800 dark:hover:bg-emerald-500 text-white font-semibold text-sm shadow-lg shadow-navy-900/10 dark:shadow-emerald-950/40 transition-all">
+                Explore Proof Points
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M5 12h14m-7-7 7 7-7 7"></path>
+                </svg>
+              </a>
+
+              <button onclick="openSummaryModal()" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-navy-900 border border-slate-300 dark:border-slate-700 hover:border-emerald-500 text-slate-800 dark:text-slate-100 font-semibold text-sm transition-all">
+                <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+                View / Print Executive Summary
+              </button>
+
+              <button onclick="copyContactInfo()" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-100 dark:bg-navy-800/80 hover:bg-slate-200/80 dark:hover:bg-navy-800 text-slate-700 dark:text-slate-300 font-medium text-sm transition-all">
+                <svg class="w-4 h-4 text-slate-500 dark:text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                Copy Contact
+              </button>
+            </div>
+          </div>
+
+          <!-- Executive Snapshot Card -->
+          <div class="lg:col-span-4">
+            <div class="bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200/90 dark:border-slate-800 shadow-xl shadow-slate-200/40 dark:shadow-none space-y-5">
+              <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Operating Principles</span>
+                  <h2 class="font-display font-bold text-base text-slate-900 dark:text-white mt-0.5">How I Create Leverage</h2>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-600 dark:text-amber-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </div>
+              </div>
+
+              <ul class="space-y-3.5 text-sm">
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 w-5 h-5 rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 text-xs font-bold">1</span>
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white">Zero-Ego Ownership</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Doing what is right—even when inconvenient—to protect standards and outcomes.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 w-5 h-5 rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 text-xs font-bold">2</span>
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white">Pre-Emptive Problem Solving</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Spotting compliance, cash-flow, and scheduling gaps before they stall momentum.</p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 w-5 h-5 rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 text-xs font-bold">3</span>
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-white">Systems &amp; Numerical Fluency</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Comfortable with numbers, P&amp;Ls, KPI tracking, and structured follow-through.</p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+                <span class="text-slate-500 dark:text-slate-400">Direct Email</span>
+                <button onclick="copyText('osazeclinton@gmail.com', 'Email copied to clipboard')" class="font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
+                  osazeclinton@gmail.com
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive KPI Metrics Bar -->
+    <section id="impact" class="py-14 bg-white dark:bg-navy-900/60 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Quantified Track Record</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">Key Impact Metrics</h2>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Click any metric card to inspect the breakdown behind the numbers.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <!-- KPI 1 -->
+          <button onclick="selectKpi(0)" id="kpi-card-0" class="kpi-card text-left p-5 rounded-2xl bg-slate-50 dark:bg-navy-900 border-2 border-emerald-500 shadow-sm transition-all hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Portfolio Managed</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-2">
+              ₦<span class="counter" data-target="2.0" data-decimals="1">2.0</span>B+
+            </div>
+            <p class="text-xs text-emerald-700 dark:text-emerald-400 font-medium mt-1.5">Peak Client Book</p>
+          </button>
+
+          <!-- KPI 2 -->
+          <button onclick="selectKpi(1)" id="kpi-card-1" class="kpi-card text-left p-5 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 transition-all hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Deposits Mobilized</span>
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-2">
+              ₦<span class="counter" data-target="2.4" data-decimals="1">2.4</span>B+
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1.5">Across 3 Tier-1 Banks</p>
+          </button>
+
+          <!-- KPI 3 -->
+          <button onclick="selectKpi(2)" id="kpi-card-2" class="kpi-card text-left p-5 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 transition-all hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">SME Loans Disbursed</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-2">
+              ₦<span class="counter" data-target="500" data-decimals="0">500</span>M+
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1.5">Cash-Flow Structured</p>
+          </button>
+
+          <!-- KPI 4 -->
+          <button onclick="selectKpi(3)" id="kpi-card-3" class="kpi-card text-left p-5 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 transition-all hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Clients Onboarded</span>
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-2">
+              <span class="counter" data-target="1300" data-decimals="0">1,300</span>+
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1.5">SME, HNI &amp; Retail</p>
+          </button>
+
+          <!-- KPI 5 -->
+          <button onclick="selectKpi(4)" id="kpi-card-4" class="kpi-card text-left p-5 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 transition-all hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Dormant Recovery</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            </div>
+            <div class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-2">
+              <span class="counter" data-target="100" data-decimals="0">100</span>+
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 font-medium mt-1.5">Accounts Reactivated</p>
+          </button>
+        </div>
+
+        <!-- Interactive KPI Detail Drawer -->
+        <div id="kpi-detail-box" class="mt-5 p-5 rounded-2xl bg-slate-100/80 dark:bg-navy-800/70 border border-slate-200 dark:border-slate-700/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span id="kpi-detail-badge" class="inline-block text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 bg-emerald-500/15 px-2.5 py-0.5 rounded-md">Portfolio Stewardship</span>
+            <h3 id="kpi-detail-title" class="font-display font-bold text-base text-slate-900 dark:text-white mt-1.5">₦2B+ Client Portfolio Managed Across Relationship Roles</h3>
+            <p id="kpi-detail-desc" class="text-sm text-slate-600 dark:text-slate-300 mt-1">Managed a ₦2B+ book at Union Bank and currently safeguard a ₦1.8B+ SME &amp; HNI portfolio at FirstBank using early-warning repayment tracking and proactive client communication.</p>
+          </div>
+          <div id="kpi-detail-pill" class="shrink-0 px-4 py-2.5 rounded-xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200">
+            FirstBank (₦1.8B+) • Union Bank (₦2B+)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies & Value Proposition -->
+    <section id="competencies" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Core Value Proposition</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5">Built for High-Speed Executive Leverage &amp; Strategy</h2>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-2.5">
+            Bridging executive operations, disciplined systems thinking, and commercial financial acumen so leaders can focus on high-leverage decisions.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- Pillar 1 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/50 transition-all shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Executive &amp; Stakeholder Leverage</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+              Serving as a trusted front door to founders, HNI clients, partners, and internal leaders—protecting executive bandwidth through crisp writing, gatekeeping, and relentless commitment follow-through.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Priority Gatekeeping</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">HNI &amp; Partner Comms</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Action-Item Tracking</span>
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/50 transition-all shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-600 dark:text-amber-400 mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Systems &amp; Process Discipline</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+              Designing repeatable routines that catch friction before it becomes a crisis. Experienced auditing KYC/AML compliance across 50+ files and running early-warning risk monitoring.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Early-Warning Tracking</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">KYC / AML Rigor</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Bottleneck Resolution</span>
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/50 transition-all shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Financial &amp; Analytical Acumen</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+              Deep fluency with numbers, P&amp;L statements, cash-flow forecasting, and credit structuring—backed by ₦500M+ in structured SME loans and ongoing MBA strategic training.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Cash-Flow Analysis</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Credit Structuring</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Portfolio KPIs</span>
+            </div>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/50 transition-all shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-600 dark:text-amber-400 mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Cross-Functional Execution</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+              Coordinating across credit, compliance, operations, and field teams to ship outcomes on deadline—including leading a 23-person grassroots financial literacy project team.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">23-Person Team Lead</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Internal Alignment</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-medium text-slate-700 dark:text-slate-300">Field Operations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verifiable Proof Points / Case Studies -->
+    <section id="case-studies" class="py-16 sm:py-20 bg-white dark:bg-navy-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Verifiable Evidence</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5">Featured Case Studies &amp; Proof Points</h2>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="inline-flex p-1 rounded-xl bg-slate-100 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 self-start">
+            <button onclick="filterItems('all')" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-navy-800 text-slate-900 dark:text-white shadow-sm transition-all">
+              All Highlights
+            </button>
+            <button onclick="filterItems('ops')" data-filter="ops" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all">
+              Executive Ops &amp; Systems
+            </button>
+            <button onclick="filterItems('finance')" data-filter="finance" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all">
+              Finance &amp; Growth
+            </button>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Case Study 1 -->
+          <article data-category="ops finance" class="filterable-card flex flex-col justify-between p-6 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">Pre-Emptive Execution</span>
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">FirstBank</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                Proactive Compliance &amp; Bottleneck Prevention Across 50+ Files
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+                Spotted subtle KYC, AML, and cash-flow documentation gaps prior to downstream credit review—resolving discrepancies directly with clients and internal units before approvals could stall.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-800 dark:text-slate-200">Result: Zero compliance escalations</span>
+              <button onclick="openCaseModal(0)" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1">
+                Read Brief
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article data-category="finance ops" class="filterable-card flex flex-col justify-between p-6 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-amber-500/15 text-amber-700 dark:text-amber-300">Portfolio &amp; Recovery</span>
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">FirstBank &amp; Union</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                ₦1.8B+ Risk Turnaround &amp; 100+ Dormant Account Reactivation
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+                Instituted early-warning repayment monitoring routines to curb delinquency while diagnosing root causes of account dormancy to recover 100+ inactive client relationships.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-800 dark:text-slate-200">Result: ₦1.2B+ deposits mobilized</span>
+              <button onclick="openCaseModal(1)" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1">
+                Read Brief
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article data-category="ops" class="filterable-card flex flex-col justify-between p-6 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/60 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">Team Leadership</span>
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Plateau State</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                23-Person Grassroots Financial Literacy &amp; Ops Rollout
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+                Directed a 23-member team delivering practical budgeting, record-keeping, cash-flow, and risk-control workshops to local businesses and households across Mangu.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-800 dark:text-slate-200">Result: 23-member team aligned</span>
+              <button onclick="openCaseModal(2)" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1">
+                Read Brief
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Timeline / Experience -->
+    <section id="experience" class="py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Career Progression</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5">Professional Experience</h2>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Consistent track record of ownership, commercial delivery, and operational rigor.</p>
+        </div>
+
+        <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 sm:ml-4 space-y-8">
+          <!-- Role 1 -->
+          <div data-category="finance ops" class="filterable-card relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="p-6 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Current Role</span>
+                  <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">SME Relationship Manager — First Bank of Nigeria</h3>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 self-start sm:self-center">
+                  Aug 2024 – Present • Benin City
+                </span>
+              </div>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-disc pl-5">
+                <li>Mobilized <strong class="text-slate-900 dark:text-white">₦1.2B+ in deposits</strong> by identifying untapped SME and HNI funding needs and structuring tailored solutions.</li>
+                <li>Safeguarded a <strong class="text-slate-900 dark:text-white">₦1.8B+ portfolio</strong> by establishing early-warning repayment monitoring and proactive client engagement routines.</li>
+                <li>Evaluated business cash flows, creditworthiness, and risk exposure to structure and disburse <strong class="text-slate-900 dark:text-white">₦500M+ in SME loans</strong>.</li>
+                <li>Diagnosed account inactivity drivers and executed structured outreach to reactivate <strong class="text-slate-900 dark:text-white">100+ dormant accounts</strong>.</li>
+                <li>Closed KYC, AML, and credit documentation gaps across <strong class="text-slate-900 dark:text-white">50+ files</strong> via tight cross-functional coordination.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 2 -->
+          <div data-category="finance ops" class="filterable-card relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="p-6 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Relationship Manager — Union Bank of Nigeria</h3>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 self-start sm:self-center">
+                  May 2023 – Aug 2024 • Benin City
+                </span>
+              </div>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-disc pl-5">
+                <li>Managed a <strong class="text-slate-900 dark:text-white">₦2B+ client portfolio</strong>, deepening relationships and driving retention and cross-sell adoption.</li>
+                <li>Mobilized over <strong class="text-slate-900 dark:text-white">₦800M in deposits</strong> and acquired <strong class="text-slate-900 dark:text-white">300+ new clients</strong> through disciplined needs-based execution.</li>
+                <li>Resolved service escalations and operational bottlenecks rapidly to protect client trust and satisfaction.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 3 -->
+          <div data-category="finance" class="filterable-card relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="p-6 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Direct Sales Agent — United Bank for Africa (Tribest Corp.)</h3>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 self-start sm:self-center">
+                  Feb 2021 – Apr 2023 • Benin City
+                </span>
+              </div>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-disc pl-5">
+                <li>Onboarded <strong class="text-slate-900 dark:text-white">1,000+ new customer accounts</strong> and mobilized over <strong class="text-slate-900 dark:text-white">₦400M in deposits</strong> in high-volume field environments.</li>
+                <li>Streamlined onboarding follow-ups and resolved account-opening friction points to consistently hit team targets.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 4 -->
+          <div data-category="ops" class="filterable-card relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-400 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="p-6 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Project Leader — Financial Inclusionist</h3>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 self-start sm:self-center">
+                  Jun 2020 – Jul 2020 • Mangu, Plateau State
+                </span>
+              </div>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-disc pl-5">
+                <li>Led a <strong class="text-slate-900 dark:text-white">23-member team</strong> delivering financial literacy workshops on budgeting, record-keeping, cash-flow management, and risk control to local businesses and households.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 5 -->
+          <div data-category="ops" class="filterable-card relative pl-7 sm:pl-9">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-navy-950"></span>
+            <div class="p-6 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/90 dark:border-slate-800 shadow-sm">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Farm Supervisor (NYSC) — Panyam Fish Farm</h3>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-slate-700 dark:text-slate-300 self-start sm:self-center">
+                  Dec 2019 – Nov 2020 • Mangu, Plateau State
+                </span>
+              </div>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-disc pl-5">
+                <li>Supervised daily farm operations, resource allocation, and staff schedules to ensure timely production execution.</li>
+                <li>Reduced feed-related operating costs by implementing an algae-based feed initiative without compromising output quality.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="credentials" class="py-16 bg-white dark:bg-navy-900/50 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8">
+          <!-- Education -->
+          <div class="lg:col-span-6 space-y-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Academic Foundation</span>
+              <h2 class="font-display text-2xl font-extrabold text-slate-900 dark:text-white mt-1">Education</h2>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900 dark:text-white">Master of Business Administration (MBA)</h3>
+                  <p class="text-sm font-medium text-emerald-600 dark:text-emerald-400 mt-0.5">Wellspring University — Benin City, Edo State</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300 text-xs font-semibold shrink-0">
+                  Candidate (Pending Thesis)
+                </span>
+              </div>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-2.5">
+                Focused on financial strategy, organizational analysis, and data-driven executive decision-making.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <h3 class="font-display font-bold text-base text-slate-900 dark:text-white">B.Sc. Aquaculture &amp; Fisheries Management</h3>
+                  <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mt-0.5">University of Benin — Benin City, Edo State</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 text-xs font-semibold shrink-0">
+                  Second Class Upper • Nov 2019
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div class="lg:col-span-6 space-y-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Continuous Learning</span>
+              <h2 class="font-display text-2xl font-extrabold text-slate-900 dark:text-white mt-1">Certifications &amp; Training</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+                <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400">2024</span>
+                <p class="font-semibold text-sm text-slate-900 dark:text-white mt-1.5">Professional Certificate in Office Administration</p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+                <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400">2024</span>
+                <p class="font-semibold text-sm text-slate-900 dark:text-white mt-1.5">Public Speaking: Financial Advisers Convey Your Expertise</p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+                <span class="text-xs font-bold text-amber-600 dark:text-amber-400">2023</span>
+                <p class="font-semibold text-sm text-slate-900 dark:text-white mt-1.5">Sales Academy Boot Camp Program</p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+                <span class="text-xs font-bold text-amber-600 dark:text-amber-400">2023</span>
+                <p class="font-semibold text-sm text-slate-900 dark:text-white mt-1.5">Accelerated Soft Skills Training</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Direct Action Section -->
+    <section id="contact" class="py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-navy-900 dark:bg-gradient-to-br dark:from-navy-900 dark:to-navy-800 text-white p-8 sm:p-12 border border-slate-800 shadow-2xl relative overflow-hidden">
+          <div class="absolute -right-16 -bottom-16 w-72 h-72 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+          <div class="relative grid md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-7 space-y-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-400">Ready from Day One</span>
+              <h2 class="font-display text-2xl sm:text-4xl font-extrabold leading-tight">
+                Let’s build high-leverage execution together.
+              </h2>
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                Available for Executive Assistant to CEO, Chief of Staff, Executive Operations, and Financial/Business Strategy opportunities. Reach out directly via email, phone, or WhatsApp.
+              </p>
+
+              <div class="pt-2 space-y-2 text-sm text-slate-300">
+                <div class="flex items-center gap-2.5">
+                  <span class="text-emerald-400 font-semibold">Email:</span>
+                  <span>osazeclinton@gmail.com</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <span class="text-emerald-400 font-semibold">Phone:</span>
+                  <span>+234 906 437 8469</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <span class="text-emerald-400 font-semibold">Location:</span>
+                  <span>Benin City, Edo State, Nigeria</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-5 flex flex-col gap-3">
+              <a href="mailto:osazeclinton@gmail.com?subject=Executive%20Opportunity%20%E2%80%94%20Clinton%20Okunoghae" class="w-full py-3.5 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm text-center shadow-lg transition-all flex items-center justify-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                Send Direct Email
+              </a>
+
+              <a href="https://wa.me/2349064378469?text=Hello%20Clinton%2C%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm text-center transition-all flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Message on WhatsApp
+              </a>
+
+              <button onclick="copyContactInfo()" class="w-full py-3 px-5 rounded-xl bg-navy-950/60 hover:bg-navy-950 border border-slate-700 text-slate-200 font-semibold text-xs text-center transition-all">
+                Copy All Contact Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8 border-t border-slate-200/80 dark:border-slate-800/80 text-center text-xs text-slate-500 dark:text-slate-400">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© 2026 Clinton Osaze Okunoghae. All rights reserved.</p>
+      <p>Executive Operations • Stakeholder Alignment • Financial Strategy</p>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeCaseModal()" aria-label="Close modal" class="absolute top-5 right-5 p-2 rounded-xl text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-navy-800 transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+      </button>
+
+      <span id="modal-tag" class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">Case Study</span>
+      <h3 id="modal-title" class="font-display text-xl font-extrabold text-slate-900 dark:text-white mt-3">Title</h3>
+
+      <div class="mt-5 space-y-4 text-sm text-slate-600 dark:text-slate-300">
+        <div>
+          <h4 class="font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-1">The Situation &amp; Risk</h4>
+          <p id="modal-situation" class="leading-relaxed"></p>
+        </div>
+        <div>
+          <h4 class="font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-1">Action &amp; Systems Applied</h4>
+          <p id="modal-action" class="leading-relaxed"></p>
+        </div>
+        <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20">
+          <h4 class="font-bold text-xs uppercase tracking-wider text-emerald-700 dark:text-emerald-300 mb-1">Verified Outcome</h4>
+          <p id="modal-outcome" class="text-slate-800 dark:text-slate-100 font-medium"></p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex justify-end">
+        <button onclick="closeCaseModal()" class="px-4 py-2 rounded-xl bg-navy-900 dark:bg-emerald-600 text-white text-xs font-semibold">
+          Close Brief
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Executive Summary / Printable View Modal -->
+  <div id="summary-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm overflow-y-auto">
+    <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative my-8">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">One-Page Executive Brief</span>
+          <h3 class="font-display text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">Clinton Osaze Okunoghae</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">+234 9064378469 • osazeclinton@gmail.com • Benin City, Edo State, Nigeria</p>
+        </div>
+        <button onclick="closeSummaryModal()" aria-label="Close summary" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-navy-800">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <div id="printable-summary" class="mt-5 space-y-4 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+        <p>
+          <strong class="text-slate-900 dark:text-white">Executive Positioning:</strong> High-ownership professional with 5+ years of experience translating executive priorities into structured execution across Tier-1 banking and field operations. Proven ability to steward ₦2B+ portfolios, mobilize ₦2.4B+ in deposits, structure ₦500M+ in SME loans, and resolve compliance or operational bottlenecks before they escalate.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 py-2">
+          <div class="p-3 rounded-xl bg-slate-100 dark:bg-navy-800">
+            <div class="font-display font-extrabold text-base text-slate-900 dark:text-white">₦2.0B+</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">Portfolio Managed</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-100 dark:bg-navy-800">
+            <div class="font-display font-extrabold text-base text-slate-900 dark:text-white">₦2.4B+</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">Deposits Mobilized</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-100 dark:bg-navy-800">
+            <div class="font-display font-extrabold text-base text-slate-900 dark:text-white">₦500M+</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">SME Loans Disbursed</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-100 dark:bg-navy-800">
+            <div class="font-display font-extrabold text-base text-slate-900 dark:text-white">1,300+</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">Clients Onboarded</div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-xs uppercase tracking-wider text-slate-900 dark:text-white mb-1.5">Core Highlights</h4>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
+            <li><strong>First Bank of Nigeria (SME Relationship Manager, 2024–Present):</strong> Mobilized ₦1.2B+ deposits; safeguarded ₦1.8B+ book via early-warning monitoring; disbursed ₦500M+ loans; reactivated 100+ dormant accounts; closed KYC/AML gaps across 50+ files.</li>
+            <li><strong>Union Bank of Nigeria (Relationship Manager, 2023–2024):</strong> Managed ₦2B+ portfolio, mobilized ₦800M+ deposits, onboarded 300+ clients.</li>
+            <li><strong>UBA / Tribest (Direct Sales Agent, 2021–2023):</strong> Onboarded 1,000+ accounts and mobilized ₦400M+ in deposits.</li>
+            <li><strong>Leadership &amp; Education:</strong> Led 23-person Financial Inclusionist project team; MBA Candidate (Wellspring University); B.Sc. Second Class Upper (UNIBEN); Office Administration Certified (2024).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <button onclick="copySummaryText()" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-navy-800 hover:bg-slate-200 dark:hover:bg-navy-700 text-slate-800 dark:text-slate-200 text-xs font-semibold transition-colors">
+          Copy Summary Text
+        </button>
+        <div class="flex items-center gap-2.5">
+          <button onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition-colors">
+            Print / Save as PDF
+          </button>
+          <button onclick="closeSummaryModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-300">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Theme initialization (defaults to dark mode for sleek executive feel, respects user toggle)
+    const htmlEl = document.documentElement;
+    if (localStorage.getItem('theme') === 'light') {
+      htmlEl.classList.remove('dark');
+    } else {
+      htmlEl.classList.add('dark');
+    }
+
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    // Toast helper
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 2800);
+    }
+
+    // Safe clipboard copy helper (works reliably in iFrames)
+    function copyText(text, successMessage) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMessage || 'Copied to clipboard');
+      } catch (err) {
+        showToast('Unable to copy automatically');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function copyContactInfo() {
+      const info = "Clinton Osaze Okunoghae | +234 9064378469 | osazeclinton@gmail.com | Benin City, Edo State, Nigeria";
+      copyText(info, "Contact details copied to clipboard!");
+    }
+
+    function copySummaryText() {
+      const summary = `CLINTON OSAZE OKUNOGHAE\nExecutive Operations, Stakeholder Coordination & Financial Strategy\n+234 9064378469 | osazeclinton@gmail.com | Benin City, Edo State, Nigeria\n\nKey Metrics: ₦2B+ Portfolio Managed | ₦2.4B+ Deposits Mobilized | ₦500M+ SME Loans Disbursed | 1,300+ Clients Onboarded | 100+ Dormant Accounts Reactivated.`;
+      copyText(summary, "Executive summary copied!");
+    }
+
+    // KPI interactive data
+    const kpiData = [
+      {
+        badge: "Portfolio Stewardship",
+        title: "₦2B+ Client Portfolio Managed Across Relationship Roles",
+        desc: "Managed a ₦2B+ book at Union Bank and currently safeguard a ₦1.8B+ SME & HNI portfolio at FirstBank using early-warning repayment tracking and proactive client communication.",
+        pill: "FirstBank (₦1.8B+) • Union Bank (₦2B+)"
+      },
+      {
+        badge: "Commercial & Deposit Growth",
+        title: "₦2.4B+ Total Deposits Mobilized Across Three Banks",
+        desc: "Consistently exceeded funding mobilization targets by pairing deep client discovery with structured follow-through: ₦1.2B+ at FirstBank, ₦800M+ at Union Bank, and ₦400M+ at UBA.",
+        pill: "₦1.2B + ₦800M + ₦400M"
+      },
+      {
+        badge: "Credit & Cash-Flow Structuring",
+        title: "₦500M+ Structured SME Loans Disbursed",
+        desc: "Evaluated business cash flows, P&Ls, and repayment capacity to structure fit-for-purpose credit facilities while maintaining strict credit governance.",
+        pill: "First Bank of Nigeria (SME)"
+      },
+      {
+        badge: "Acquisition & Onboarding",
+        title: "1,300+ Clients & Accounts Onboarded",
+        desc: "Built high-volume acquisition pipelines and streamlined account-opening friction—onboarding 1,000+ accounts at UBA and 300+ relationship clients at Union Bank.",
+        pill: "UBA (1,000+) • Union Bank (300+)"
+      },
+      {
+        badge: "Turnaround & Retention",
+        title: "100+ Dormant & Inactive Accounts Reactivated",
+        desc: "Analyzed account activity logs to diagnose root causes of inactivity and executed targeted re-engagement campaigns to recover trapped relationship value.",
+        pill: "Root-Cause Diagnosis & Outreach"
+      }
+    ];
+
+    function selectKpi(index) {
+      document.querySelectorAll('.kpi-card').forEach((card, i) => {
+        if (i === index) {
+          card.classList.remove('border', 'border-slate-200', 'dark:border-slate-800');
+          card.classList.add('border-2', 'border-emerald-500');
+        } else {
+          card.classList.remove('border-2', 'border-emerald-500');
+          card.classList.add('border', 'border-slate-200', 'dark:border-slate-800');
+        }
+      });
+
+      const item = kpiData[index];
+      document.getElementById('kpi-detail-badge').textContent = item.badge;
+      document.getElementById('kpi-detail-title').textContent = item.title;
+      document.getElementById('kpi-detail-desc').textContent = item.desc;
+      document.getElementById('kpi-detail-pill').textContent = item.pill;
+    }
+
+    // Filterable Experience & Case Studies
+    function filterItems(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.add('active', 'bg-white', 'dark:bg-navy-800', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+          btn.classList.remove('text-slate-600', 'dark:text-slate-400');
+        } else {
+          btn.classList.remove('active', 'bg-white', 'dark:bg-navy-800', 'text-slate-900', 'dark:text-white', 'shadow-sm');
+          btn.classList.add('text-slate-600', 'dark:text-slate-400');
+        }
+      });
+
+      document.querySelectorAll('.filterable-card').forEach(card => {
+        const cats = card.dataset.category || '';
+        if (category === 'all' || cats.includes(category)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Case Study Modal Logic
+    const caseStudies = [
+      {
+        tag: "Pre-Emptive Compliance & Systems • FirstBank",
+        title: "Proactive Compliance & Bottleneck Prevention Across 50+ Files",
+        situation: "In high-velocity SME lending and account onboarding, subtle KYC, AML, or cash-flow documentation gaps often go unnoticed until files reach downstream credit or compliance approval—causing painful delays and damaged client trust.",
+        action: "Instituted a pre-submission verification checklist, personally auditing every file before escalation, flagging exact missing items early, and coordinating directly between business owners and internal operations teams.",
+        outcome: "Maintained 100% regulatory compliance across 50+ accounts and loan applications while eliminating avoidable approval bottlenecks."
+      },
+      {
+        tag: "Portfolio Stewardship & Recovery • FirstBank & Union Bank",
+        title: "₦1.8B+ Risk Turnaround & 100+ Dormant Account Reactivation",
+        situation: "Managing a ₦1.8B+ SME & HNI book required both protecting existing credit quality against macroeconomic pressure and unlocking revenue trapped in inactive client accounts.",
+        action: "Built early-warning repayment tracking routines to engage borrowers before due dates, while segmenting dormant accounts by inactivity drivers to run targeted reactivation outreach.",
+        outcome: "Safeguarded portfolio health across ₦1.8B+ in assets, reactivated 100+ dormant accounts, and mobilized ₦1.2B+ in deposits."
+      },
+      {
+        tag: "Cross-Functional Leadership • Plateau State",
+        title: "23-Person Grassroots Financial Literacy & Risk Rollout",
+        situation: "Local small businesses and households in Mangu lacked structured frameworks for cash-flow separation, budgeting, and credit risk management.",
+        action: "Organized and led a 23-member team, assigning field tracks, standardizing training modules, and coordinating community outreach sessions.",
+        outcome: "Successfully delivered hands-on financial and risk-control workshops to local businesses and households on schedule."
+      }
+    ];
+
+    function openCaseModal(idx) {
+      const cs = caseStudies[idx];
+      document.getElementById('modal-tag').textContent = cs.tag;
+      document.getElementById('modal-title').textContent = cs.title;
+      document.getElementById('modal-situation').textContent = cs.situation;
+      document.getElementById('modal-action').textContent = cs.action;
+      document.getElementById('modal-outcome').textContent = cs.outcome;
+      const modal = document.getElementById('case-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCaseModal() {
+      const modal = document.getElementById('case-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openSummaryModal() {
+      const modal = document.getElementById('summary-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSummaryModal() {
+      const modal = document.getElementById('summary-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modals on backdrop click or Escape key
+    ['case-modal', 'summary-modal'].forEach(id => {
+      document.getElementById(id).addEventListener('click', (e) => {
+        if (e.target.id === id) {
+          e.target.classList.add('hidden');
+          e.target.classList.remove('flex');
+        }
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeCaseModal();
+        closeSummaryModal();
+      }
+    });
+  </script>
+</body>
+</html>
